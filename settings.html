@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Setting</title>
+    <link rel="stylesheet" href="settings.css" />
+  </head>
+  <body>
+    <main>
+      <h3>Setting</h3>
+
+      <label for="focus-minutes">타이머 시간(분)</label>
+      <input type="number" id="focus-minutes" min="1" max="60" value="25" />
+      <button type="button" id="save">저장</button>
+
+      <p><a href="index.html">메인으로 돌아가기</a></p>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="settings.js"></script>
+  </body>
+</html>
